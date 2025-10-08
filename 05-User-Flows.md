@@ -22,6 +22,7 @@ flowchart LR
   L --> M{"Đăng nhập thành công?"}
   M -- "Yes" --> K
   M -- "No" --> N["Hiển thị lỗi + Reset password"] --> B
+```mermaid
 Step-by-step (happy path)
 Mở app → nhấn Sign up / Login.
 
