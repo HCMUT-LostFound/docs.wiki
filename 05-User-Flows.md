@@ -1,109 +1,61 @@
-05. User Flows
-5.1 Flow 1 — Đăng ký / Đăng nhập (.hcmut.edu)
-Flowchart
-flowchart LR
-  A["Mở ứng dụng"] --> B["Nhấn <b>Đăng ký / Đăng nhập</b>"]
-  B --> C{".hcmut.edu email?"}
-  C -- "Có" --> D["Nhập email + mật khẩu<br/>hoặc chọn SSO"]
-  C -- "Không" --> E["Hiển thị lỗi<br/>'Chỉ cho phép .hcmut.edu'"] --> B
+## Luồng người dùng (User Flows)
 
-  D --> F{"Lần đầu đăng nhập?"}
-  F -- "Có (Đăng ký)" --> G["Điền Tên + MSSV"]
-  G --> H{"Xác thực email?"}
-  H -- "SSO thành công" --> I["Tạo tài khoản"]
-  H -- "Cần xác thực qua link" --> J["Gửi email xác thực"] --> I
-  I --> K["Đi tới Trang chủ"]
+Dưới đây là sơ đồ luồng người dùng cho hai tính năng MVP quan trọng nhất, mô tả từng bước cách người dùng tương tác với hệ thống.
 
-  F -- "Không (Đăng nhập)" --> L["Xác thực thông tin"]
-  L --> M{"Đăng nhập thành công?"}
-  M -- "Có" --> K
-  M -- "Không" --> N["Hiển thị lỗi + tùy chọn Reset mật khẩu"] --> B
+### Luồng 1: Đăng tin đồ thất lạc / nhặt được (Posting a Lost/Found Item)
 
-Step-by-step (happy path)
-Mở ứng dụng → nhấn Đăng ký / Đăng nhập.
+Đây là luồng hành động cốt lõi, cho phép người dùng đóng góp thông tin vào hệ thống. Luồng này bắt đầu khi người dùng có nhu cầu đăng một món đồ họ bị mất hoặc nhặt được.
 
-Nhập email @hcmut.edu.vn → đăng ký lần đầu (điền tên, MSSV) hoặc đăng nhập.
+**Đối tượng:** Sinh viên bị mất đồ hoặc nhặt được đồ của người khác.
 
-Xác thực email qua SSO hoặc link xác thực.
+**Mục tiêu:** Đăng một bài tin mới lên hệ thống một cách nhanh chóng và đầy đủ thông tin.
 
-Thành công → vào Trang chủ.
+**Các bước thực hiện:**
 
-Acceptance Criteria
-Chỉ cho phép email có domain .hcmut.edu.vn (hoặc domain trường có thể cấu hình).
+1.  **Bắt đầu:** Người dùng truy cập vào ứng dụng/website và chọn nút **"Đăng tin mới"**.
+2.  **Kiểm tra đăng nhập:** Hệ thống kiểm tra người dùng đã đăng nhập hay chưa.
+    * **Nếu chưa:** Chuyển hướng đến trang **Đăng nhập / Đăng ký**. Người dùng nhập email `.hcmut.edu` và mật khẩu để tiếp tục. Sau khi thành công, hệ thống tự động chuyển về form đăng tin.
+    * **Nếu đã đăng nhập:** Chuyển thẳng đến bước 3.
+3.  **Điền thông tin:** Người dùng được đưa đến form đăng tin và điền các thông tin bắt buộc:
+    * Chọn loại tin: **"Tôi làm mất"** hoặc **"Tôi nhặt được"**.
+    * Tải lên **hình ảnh** của món đồ (nếu có).
+    * Nhập **tiêu đề** và **mô tả chi tiết** (đặc điểm, tình trạng...).
+    * Chọn **loại đồ** (ví dụ: thẻ sinh viên, chìa khóa, điện thoại...).
+    * Chọn **vị trí** bị mất/nhặt được (có thể là danh sách các địa điểm trong trường hoặc chọn trên bản đồ).
+4.  **Xác nhận và Đăng bài:** Người dùng nhấn nút **"Đăng tin"**.
+5.  **Kết thúc:** Hệ thống xử lý, lưu bài đăng và hiển thị thông báo **"Đăng tin thành công"**. Người dùng được chuyển hướng đến trang chi tiết bài đăng vừa tạo hoặc trang quản lý các tin đã đăng của mình.
 
-Hỗ trợ đăng nhập một lần (SSO) nếu trường hỗ trợ, hoặc fallback về phương thức email + mật khẩu.
+**Sơ đồ luồng (dạng văn bản):**
 
-Có luồng xác thực email (người dùng ở trạng thái “chờ xác thực”).
+`Bắt đầu` -> `Nhấn "Đăng tin"` -> `Hệ thống kiểm tra đăng nhập`
+    - `[Chưa đăng nhập]` -> `Trang Đăng nhập/Đăng ký` -> `Nhập email & mật khẩu` -> `Đăng nhập thành công` -> `Form Đăng tin`
+    - `[Đã đăng nhập]` -> `Form Đăng tin`
+-> `Điền thông tin (Ảnh, Mô tả, Vị trí)` -> `Nhấn "Đăng tin"` -> `Hệ thống xử lý` -> `Thông báo thành công` -> `Kết thúc`
 
-Hiển thị thông báo lỗi rõ ràng và có chức năng đặt lại mật khẩu.
+---
 
-Chuyển hướng hợp lý sau khi đăng nhập (về Trang chủ hoặc trang trước đó).
+### Luồng 2: Tìm kiếm đồ và liên hệ người đăng (Searching for an Item and Contacting)
 
-5.2 Flow 2 — Đăng tin Mất/Nhặt (ảnh + mô tả + vị trí)
-Flowchart
-flowchart LR
-  A["Trang chủ"] --> B["Nhấn <b>+ Bài đăng mới</b>"]
-  B --> C["Chọn loại: <i>Mất</i> hoặc <i>Nhặt được</i>"]
-  C --> D["Nhập tiêu đề + mô tả chi tiết"]
-  D --> E["Thêm ảnh (1–5 ảnh)"]
-  E --> F["Chọn vị trí (bản đồ / địa điểm có sẵn trong trường)"]
-  F --> G["Gửi đi"]
+Đây là luồng hành động quan trọng thứ hai, giúp người dùng tìm thấy món đồ mình cần và kết nối với người đăng tin.
 
-  G --> H{"Dữ liệu hợp lệ?"}
-  H -- "Không" --> H1["Hiển thị lỗi (thiếu ảnh/tiêu đề/vị trí)"] --> B
-  H -- "Có" --> I["Tạo bài đăng"]
-  I --> J["Hiển thị thông báo thành công"]
-  J --> K["Đi tới trang chi tiết bài đăng"]
-  K --> L["(Hệ thống) Bắt đầu khớp nối sơ bộ"]
-  L --> L1["Tìm các bài đăng phù hợp theo từ khóa & vị trí"] --> M["Gợi ý liên hệ / các bài đăng liên quan"]
+**Đối tượng:** Sinh viên bị mất đồ và đang tìm kiếm thông tin trên hệ thống.
 
-Step-by-step (happy path)
-Từ Trang chủ → nhấn + Bài đăng mới.
+**Mục tiêu:** Tìm thấy bài đăng phù hợp với món đồ bị mất và liên hệ trực tiếp với người nhặt được.
 
-Chọn Mất hoặc Nhặt được → nhập tiêu đề, mô tả, ảnh, và vị trí.
+**Các bước thực hiện:**
 
-Nhấn Gửi đi → bài đăng được tạo → chuyển đến trang chi tiết.
+1.  **Bắt đầu:** Người dùng truy cập trang chủ của ứng dụng/website.
+2.  **Sử dụng chức năng tìm kiếm:** Người dùng tương tác với thanh tìm kiếm và bộ lọc:
+    * Nhập **từ khóa** liên quan đến món đồ (ví dụ: "Thẻ sinh viên Nguyễn Văn A", "chìa khóa xe máy", "tai nghe airpods").
+    * (Tùy chọn) Áp dụng **bộ lọc** để thu hẹp kết quả: lọc theo **loại đồ**, **khu vực** (Tòa nhà H1, Thư viện,...) hoặc **thời gian đăng**.
+3.  **Xem kết quả:** Người dùng nhấn nút **"Tìm kiếm"**. Hệ thống trả về một danh sách các bài đăng phù hợp với tiêu chí.
+4.  **Chọn và xem chi tiết:** Người dùng lướt qua danh sách, thấy một bài đăng có khả năng là của mình và nhấp vào để xem chi tiết. Trang chi tiết sẽ hiển thị đầy đủ hình ảnh, mô tả, vị trí và thời gian.
+5.  **Bắt đầu liên hệ:** Sau khi xác định đây có thể là món đồ của mình, người dùng nhấn nút **"Nhắn tin cho người đăng"** hoặc **"Liên hệ"**.
+6.  **Chuyển đến khung Chat 1-1:** Hệ thống mở ra một giao diện trò chuyện riêng tư giữa người tìm và người đăng.
+    * *Lưu ý: Tương tự luồng 1, nếu người dùng chưa đăng nhập, hệ thống sẽ yêu cầu đăng nhập trước khi cho phép gửi tin nhắn.*
+7.  **Trao đổi thông tin:** Người dùng bắt đầu cuộc hội thoại, gửi tin nhắn để mô tả thêm các đặc điểm xác nhận quyền sở hữu và hẹn thời gian, địa điểm để nhận lại đồ.
+8.  **Kết thúc:** Cuộc trò chuyện tiếp diễn cho đến khi hai bên sắp xếp được việc trao trả thành công.
 
-Hệ thống chạy thuật toán khớp nối sơ bộ (dựa trên từ khóa + vị trí) → gợi ý kết nối với các tin đăng liên quan.
+**Sơ đồ luồng (dạng văn bản):**
 
-Acceptance Criteria
-Các trường bắt buộc: tiêu đề, mô tả tối thiểu, ít nhất 1 ảnh, vị trí.
-
-Vị trí hỗ trợ chọn trên bản đồ và các địa điểm có sẵn (VD: BK A4, A5, thư viện, bãi xe…).
-
-Cho phép xem trước, xóa, và sắp xếp lại ảnh trước khi đăng.
-
-Sau khi tạo: hiển thị thông báo “Tạo bài thành công” và chuyển hướng đến trang chi tiết của bài đăng.
-
-Có hook để kích hoạt “gợi ý khớp nối” (có thể chỉ là log hoặc placeholder ở phiên bản MVP).
-
-5.3 Flow 3 — Tìm kiếm & Bộ lọc (thực hiện song song trong Sprint 1)
-Flowchart
-flowchart LR
-  A["Trang chủ"] --> B["Thanh <b>Tìm kiếm</b> / nút <b>Bộ lọc</b>"]
-  B --> C{"Nhập từ khóa?"}
-  C -- "Có" --> D["Truy vấn index (tiêu đề, mô tả, tags)"]
-  C -- "Không" --> E["Chọn bộ lọc: loại (Mất/Nhặt), danh mục, thời gian, vị trí"]
-  E --> D
-
-  D --> F{"Có kết quả?"}
-  F -- "Có" --> G["Hiển thị danh sách + ghim trên bản đồ"]
-  G --> H["Nhấn vào một kết quả"]
-  H --> I["Trang chi tiết bài đăng"]
-  I --> J["Hành động: Trò chuyện, Lưu, Báo đã trao trả"]
-
-  F -- "Không" --> K["Trạng thái trống: gợi ý từ khóa/bộ lọc khác"]
-
-Step-by-step (happy path)
-Từ Trang chủ, người dùng nhập từ khóa vào thanh tìm kiếm hoặc mở Bộ lọc.
-
-Ứng dụng thực thi truy vấn → trả về danh sách kết quả và các ghim trên bản đồ.
-
-Mở chi tiết một bài đăng → chọn Trò chuyện, Lưu, hoặc Báo cáo đã trao trả.
-
-Acceptance Criteria
-Tìm kiếm theo tiêu đề/mô tả/tags; lọc theo Loại, Danh mục, Thời gian, Vị trí.
-
-Trang thái trống (không có kết quả) thân thiện và có gợi ý để thay đổi bộ lọc.
-
-Kết quả hiển thị có nhãn Mất/Nhặt được, thời điểm đăng, và khoảng cách ước lượng.
+`Bắt đầu` -> `Truy cập Trang chủ/Tìm kiếm` -> `Nhập từ khóa & sử dụng bộ lọc` -> `Nhấn "Tìm kiếm"` -> `Hệ thống hiển thị danh sách kết quả` -> `Người dùng chọn một bài đăng` -> `Xem chi tiết bài đăng` -> `Nhấn "Nhắn tin/Liên hệ"` -> `Hệ thống kiểm tra đăng nhập` -> `Mở giao diện Chat 1-1` -> `Người dùng gửi tin nhắn để xác thực` -> `Kết thúc`
