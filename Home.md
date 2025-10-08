@@ -1,4 +1,4 @@
-# LostFound – BKU (Mục lục)
+# LostFound (Mục lục)
 1. [Project Overview](./01-Project-Overview)
 2. [Market Research](./02-Market-Research)
 3. [Business Model Canvas](./03-Business-Canvas)
