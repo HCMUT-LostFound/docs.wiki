@@ -1,4 +1,4 @@
-# BUSINESS MODEL CANVAS
+![alt](url)# BUSINESS MODEL CANVAS
 
 | **PROBLEM** | **SOLUTION** | **VALUE** |
 |--------------|--------------|------------|
