@@ -1,6 +1,6 @@
 # Project Overview
 ## Tên dự án
-Lost & Found – BKU
+HCMUT - LostFound
 
 ## Slogan
 "Nhặt là trả – Mất là tìm"
