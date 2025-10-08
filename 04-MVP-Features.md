@@ -5,7 +5,7 @@
 | **Tính năng** | **Mô tả** | **Ghi chú** |
 |------------------|--------------|----------------|
 | **Đăng tin Mất/Nhặt** | Người dùng có thể đăng bài mô tả món đồ bị mất hoặc nhặt được, kèm **hình ảnh**, **mô tả chi tiết** và **vị trí**. | Tính năng cốt lõi – nền tảng của hệ thống. |
-| **Tìm kiếm / Bộ lọc** | Cho phép tìm kiếm bài đăng theo **từ khóa**, **loại đồ**, **khu vực**, hoặc **thời gian đăng**. | Giúp người dùng nhanh chóng tìm đúng thông tin cần. |
+| **Tìm kiếm / Bộ lọc** | Cho phép tìm kiếm bài đăng theo **từ khóa**, **loại đồ**, **khu vực** hoặc **thời gian đăng**. | Giúp người dùng nhanh chóng tìm đúng thông tin cần. |
 | **Đăng ký / Đăng nhập** | Hỗ trợ người dùng tạo tài khoản hoặc đăng nhập bằng **email .hcmut.edu**. | Đảm bảo tính xác thực trong phạm vi sinh viên. |
 | **Liên hệ 1–1 (Chat/Inbox)** | Cho phép người đăng và người quan tâm nhắn tin trực tiếp trong ứng dụng. | Tăng bảo mật, không cần chia sẻ số điện thoại. |
 | **Xác thực chủ đồ nâng cao** | Cung cấp cơ chế xác minh người nhận (ví dụ: mô tả đặc điểm hoặc xác nhận qua quản lý). | Dự kiến triển khai giai đoạn sau MVP. |
@@ -33,7 +33,7 @@
 - **Đăng tin Mất/Nhặt**  
   Người dùng đăng bài mô tả đồ bị mất hoặc nhặt (ảnh + mô tả + vị trí).
 - **Tìm kiếm & Bộ lọc**  
-  Tìm kiếm bài đăng theo từ khóa, loại đồ, hoặc vị trí.
+  Tìm kiếm bài đăng theo từ khóa, loại đồ hoặc vị trí.
 - **Đăng nhập cơ bản**  
   Cho phép đăng ký / đăng nhập bằng email `.hcmut.edu`.
 
