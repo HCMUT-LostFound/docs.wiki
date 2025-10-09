@@ -1,6 +1,6 @@
-## MVP Features & Ưu tiên (Impact–Effort)
+# MVP Features & Ưu tiên (Impact–Effort)
 
-### Danh sách tính năng MVP
+## Danh sách tính năng MVP
 
 | **Tính năng** | **Mô tả** | **Ghi chú** |
 |------------------|--------------|----------------|
@@ -13,7 +13,7 @@
 
 ---
 
-### Impact–Effort Matrix
+## Impact–Effort Matrix
 
 | **Tính năng** | **Tác động (Impact)** | **Nỗ lực (Effort)** | **Ưu tiên** | **Ghi chú** |
 |------------------|---------------------------|--------------------------|----------------|----------------|
@@ -27,9 +27,9 @@
 ---
 
 
-## Lộ trình triển khai (Roadmap)
+# Lộ trình triển khai (Roadmap)
 
-### **Sprint 1**
+## **Sprint 1**
 - **Đăng tin Mất/Nhặt**  
   Người dùng đăng bài mô tả đồ bị mất hoặc nhặt (ảnh + mô tả + vị trí).
 - **Tìm kiếm & Bộ lọc**  
@@ -39,13 +39,13 @@
 
 ---
 
-### **Sprint 2**
+## **Sprint 2**
 - **Chat 1–1 giữa người mất và người nhặt**  
   Hỗ trợ nhắn tin trực tiếp trong hệ thống để xác nhận và trao đổi thông tin.
 
 ---
 
-### **Giai đoạn sau (Post-MVP)**
+## **Giai đoạn sau (Post-MVP)**
 - **Xác thực chủ đồ nâng cao**  
   Cơ chế xác minh người nhận (trả lời mô tả chi tiết hoặc xác thực qua quản lý).
 - **Hệ thống điểm uy tín**  
