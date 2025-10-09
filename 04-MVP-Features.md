@@ -28,25 +28,33 @@
 
 
 # Lộ trình triển khai (Roadmap)
-## **Sprint 1**
-- **Đăng tin Mất/Nhặt**  
-  Người dùng đăng bài mô tả đồ bị mất hoặc nhặt (ảnh + mô tả + vị trí).
-- **Tìm kiếm & Bộ lọc**  
-  Tìm kiếm bài đăng theo từ khóa, loại đồ hoặc vị trí.
-- **Đăng nhập cơ bản**  
-  Cho phép đăng ký / đăng nhập bằng email `.hcmut.edu`.
+## Milestone 1: MVP Release
+### **Sprint 1**
+- **Thiết lập hệ thống & Xác thực người dùng**  
+  Thiết lập hệ thống ban đầu và cho phép đăng ký / đăng nhập bằng email `.hcmut.edu`.
 
 ---
 
-## **Sprint 2**
-- **Chat 1–1 giữa người mất và người nhặt**  
-  Hỗ trợ nhắn tin trực tiếp trong hệ thống để xác nhận và trao đổi thông tin.
+### **Sprint 2**
+- **Đăng tin mất đồ / nhặt được đồ**  
+  Cho phép người dùng có thể tạo một bài đăng tìm đồ hoặc nhặt được đồ một cách hoàn chỉnh.
 
 ---
 
-## **Giai đoạn sau (Post-MVP)**
+### **Sprint 3**
+- **Tìm kiếm & Hoàn thiện MVP**  
+  Cung cấp cho người dùng khả năng tìm kiếm và lọc các bài đăng, đồng thời hoàn thiện sản phẩm để sẵn sàng ra mắt.
+
+---
+
+## **Milestone 2: Beta Release**
+### **Sprint 4**
 - **Xác thực chủ đồ nâng cao**  
   Cơ chế xác minh người nhận (trả lời mô tả chi tiết hoặc xác thực qua quản lý).
+
+---
+
+### **Sprint 5**
 - **Hệ thống điểm uy tín**  
   Gán điểm uy tín cho người dùng dựa trên lịch sử đăng bài và trao trả thành công.
 
