@@ -17,12 +17,12 @@
 
 | **Tính năng** | **Tác động (Impact)** | **Nỗ lực (Effort)** | **Ưu tiên** | **Ghi chú** |
 |------------------|---------------------------|--------------------------|----------------|----------------|
-| **Đăng tin Mất/Nhặt** | Cao | Trung bình | **Sprint 1** | Tính năng chính, cần hoàn thiện đầu tiên. |
-| **Tìm kiếm / Bộ lọc** | Cao | Trung bình | **Sprint 1** | Cần song song với đăng tin để người dùng tra cứu. |
 | **Đăng nhập cơ bản** | Trung bình | Thấp | **Sprint 1** | Cần sớm để quản lý người dùng và dữ liệu. |
-| **Chat 1–1** | Cao | TB–Cao | **Sprint 2** | Ưu tiên cao, triển khai sau nền tảng ổn định. |
-| **Xác thực chủ đồ nâng cao** | Rất cao | Cao | **Roadmap** | Bổ sung sau khi có dữ liệu và user base. |
-| **Điểm uy tín người dùng** | Trung bình | Trung bình | **Roadmap** | Cần hệ thống hoạt động ổn định trước khi thêm. |
+| **Đăng tin Mất/Nhặt** | Cao | Trung bình | **Sprint 2** | Tính năng chính, cần hoàn thiện đầu tiên. |
+| **Tìm kiếm / Bộ lọc** | Cao | Trung bình | **Sprint 3** | Cần song song với đăng tin để người dùng tra cứu. |
+| **Xác thực chủ đồ nâng cao** | Rất cao | Cao | **Sprint 4** | Bổ sung sau khi có dữ liệu và user base. |
+| **Điểm uy tín người dùng** | Trung bình | Trung bình | **Sprint 5** | Cần hệ thống hoạt động ổn định trước khi thêm. |
+| **Chat 1–1** | Cao | TB–Cao | **Roadmap** | Ưu tiên cao, triển khai sau nền tảng ổn định. |
 
 ---
 
