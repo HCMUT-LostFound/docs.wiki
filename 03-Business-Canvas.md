@@ -1,4 +1,4 @@
 # BUSINESS MODEL CANVAS
 
 
-<img width="1280" height="720" alt="Bản sao của Business model canvas (1)" src="https://github.com/user-attachments/assets/03f5b57c-2559-43da-a5e9-cc8c15dacc25" />
+<img width="1280" height="720" alt="Bản sao của Business model canvas" src="https://github.com/user-attachments/assets/eedd57a9-e6ca-4360-9958-d8973702032d" />
