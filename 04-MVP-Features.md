@@ -85,8 +85,7 @@ Bảng sau thể hiện mối liên hệ giữa **tính năng MVP**, **Sprint**,
 ---
 
 ### Ghi chú:
-- **Sprint 1 (MVP)**: Hoàn thiện các tính năng nền tảng — đăng bài, tìm kiếm, đăng nhập, CI, docs.  
-- **Sprint 2 (Beta)**: Bổ sung Chat realtime, Notification, tối ưu trải nghiệm.  
-- **Post-MVP (Roadmap)**: Các tính năng nâng cao như xác thực chủ đồ & điểm uy tín người dùng.
+- **Milestone 1 (MVP Release)**: Tập trung vào việc xây dựng và hoàn thiện các tính năng nền tảng trong 3 sprint đầu tiên. Mục tiêu là ra mắt một sản phẩm hoàn chỉnh cho phép người dùng đăng nhập, đăng tin và tìm kiếm.
+- **Milestone 2 (Beta Release)**: Sau khi có sản phẩm cốt lõi, giai đoạn này tập trung vào việc xây dựng lòng tin và độ tin cậy cho cộng đồng thông qua các tính năng xác thực chủ đồ nâng cao và hệ thống điểm uy tín.
 
 ---
