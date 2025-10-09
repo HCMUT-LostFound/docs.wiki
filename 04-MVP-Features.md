@@ -66,16 +66,15 @@ Bảng sau thể hiện mối liên hệ giữa **tính năng MVP**, **Sprint**,
 
 | **Tính năng** | **Sprint** | **Stage** | **Issue(s)** | **Repo** |
 |----------------|------------|------------|---------------|-----------|
-| **Đăng tin Mất/Nhặt** | Sprint 1 | MVP | [#1 [FE] Form tạo bài đăng (ảnh + mô tả + vị trí)](https://github.com/HCMUT-LostFound/frontend/issues/1), [#1 [BE] API tạo bài đăng + lưu ảnh](https://github.com/HCMUT-LostFound/backend/issues/1) | frontend / backend |
-| **Tìm kiếm / Bộ lọc** | Sprint 1 | MVP | [#3 [FE] UI tìm kiếm + bộ lọc](https://github.com/HCMUT-LostFound/frontend/issues/3), [#2 [BE] API tìm kiếm & lọc](https://github.com/HCMUT-LostFound/backend/issues/2) | frontend / backend |
-| **Đăng ký / Đăng nhập (.hcmut.edu)** | Sprint 1 | MVP | [#4 [FE] Màn hình Đăng ký/Đăng nhập + Guard route](https://github.com/HCMUT-LostFound/frontend/issues/4), [#3 [BE] Auth .hcmut.edu (email/password + JWT)](https://github.com/HCMUT-LostFound/backend/issues/3) | frontend / backend |
-| **Trang chi tiết bài đăng** | Sprint 1 | MVP | [#2 [FE] Trang chi tiết bài đăng](https://github.com/HCMUT-LostFound/frontend/issues/2) | frontend |
-| **Chat 1–1 (Inbox)** | Sprint 2 | Beta | [#6 [FE] UI Chat 1–1 (list + khung chat + realtime)](https://github.com/HCMUT-LostFound/frontend/issues/6), [#5 [BE] Thiết kế mô hình Chat + API/Socket](https://github.com/HCMUT-LostFound/backend/issues/5) | frontend / backend |
-| **Thông báo tin nhắn (Notification)** | Sprint 2 | Beta | [#7 [FE] Notification tin nhắn](https://github.com/HCMUT-LostFound/frontend/issues/7) | frontend |
-| **Xác thực chủ đồ nâng cao** | Post-MVP | Final | *(chưa triển khai – Roadmap)* | — |
-| **Điểm uy tín người dùng** | Post-MVP | Final | *(chưa triển khai – Roadmap)* | — |
-| **CI / Hạ tầng** | Sprint 1 | MVP | [#5 [FE] CI Frontend (build + lint)](https://github.com/HCMUT-LostFound/frontend/issues/5), [#4 [BE] CI Backend (lint + test trên PR)](https://github.com/HCMUT-LostFound/backend/issues/4) | frontend / backend |
-| **Tài liệu & Wiki** | Sprint 1 | MVP | [#1 Docs: README & Hướng dẫn Wiki](https://github.com/HCMUT-LostFound/docs/issues/1) | docs |
+| **Đăng ký / Đăng nhập (.hcmut.edu)** | **Sprint1** | MVP | [#3 [BE] Auth .hcmut.edu (email/password + JWT)](https://github.com/HCMUT-LostFound/backend/issues/3), [#4 [FE] Màn hình Đăng ký/Đăng nhập + Guard route](https://github.com/HCMUT-LostFound/frontend/issues/4) | backend / frontend |
+| **Đăng tin Mất/Nhặt** | **Sprint2** | MVP | [#1 [BE] API tạo bài đăng + lưu ảnh](https://github.com/HCMUT-LostFound/backend/issues/1), [#1 [FE] Form tạo bài đăng (ảnh + mô tả + vị trí)](https://github.com/HCMUT-LostFound/frontend/issues/1) | backend / frontend |
+| **Tìm kiếm / Bộ lọc** | **Sprint3** | MVP | [#2 [BE] API tìm kiếm & lọc](https://github.com/HCMUT-LostFound/backend/issues/2), [#3 [FE] UI tìm kiếm + bộ lọc](https://github.com/HCMUT-LostFound/frontend/issues/3) | backend / frontend |
+| **Trang chi tiết bài đăng** | **Sprint3** | MVP | [#2 [FE] Trang chi tiết bài đăng](https://github.com/HCMUT-LostFound/frontend/issues/2) | frontend | 
+| **CI / Hạ tầng kiểm thử** | **Sprint1** | MVP | [#4 [BE] CI Backend (lint + test trên PR)](https://github.com/HCMUT-LostFound/backend/issues/4), [#5 [FE] CI Frontend (build + lint)](https://github.com/HCMUT-LostFound/frontend/issues/5) | backend / frontend |
+| **Chat 1–1 (Inbox)** | **Sprint3** | Beta | [#5 [BE] Thiết kế mô hình Chat + API/Socket](https://github.com/HCMUT-LostFound/backend/issues/5), [#6 [FE] UI Chat 1–1 (list + khung chat + realtime)](https://github.com/HCMUT-LostFound/frontend/issues/6) | backend / frontend | 
+| **Notification tin nhắn (Realtime)** | **Sprint3** | Beta | [#7 [FE] Notification tin nhắn](https://github.com/HCMUT-LostFound/frontend/issues/7) | frontend |
+| **Xác thực chủ đồ nâng cao** | **Sprint4** | Beta | *(Dự kiến – Roadmap)* | — | 
+| **Điểm uy tín người dùng** | **Sprint5** | Beta | *(Dự kiến – Roadmap)* | — | 
 
 ---
 
