@@ -28,7 +28,6 @@
 
 
 # Lộ trình triển khai (Roadmap)
-
 ## **Sprint 1**
 - **Đăng tin Mất/Nhặt**  
   Người dùng đăng bài mô tả đồ bị mất hoặc nhặt (ảnh + mô tả + vị trí).
