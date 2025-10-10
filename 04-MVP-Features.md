@@ -8,7 +8,7 @@
 | **Đăng tin Mất/Nhặt** | Người dùng có thể đăng bài mô tả món đồ bị mất hoặc nhặt được, kèm **hình ảnh**, **mô tả chi tiết** và **vị trí**. | Tính năng cốt lõi – nền tảng của hệ thống. |
 | **Tìm kiếm / Bộ lọc** | Cho phép tìm kiếm bài đăng theo **từ khóa**, **loại đồ**, **khu vực** hoặc **thời gian đăng**. | Giúp người dùng nhanh chóng tìm đúng thông tin cần. |
 
-## Danh sách tính năng Post - MVP
+## Danh sách tính năng Post-MVP
 
 | **Tính năng** | **Mô tả** | **Ghi chú** |
 |------------------|--------------|----------------|
