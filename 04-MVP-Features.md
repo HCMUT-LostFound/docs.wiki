@@ -36,7 +36,7 @@
 ## Milestone 1: MVP Release
 ### **Sprint 1**
 - **Thiết lập hệ thống & Xác thực người dùng**  
-  Thiết lập hệ thống ban đầu và cho phép đăng ký / đăng nhập bằng email `.hcmut.edu`.
+  Thiết lập hệ thống ban đầu và cho phép đăng nhập bằng email `.hcmut.edu`.
 
 ---
 
@@ -71,7 +71,7 @@ Bảng sau thể hiện mối liên hệ giữa **tính năng MVP**, **Sprint**,
 
 | **Tính năng** | **Sprint** | **Stage** | **Issue(s)** | **Repo** |
 |----------------|------------|------------|---------------|-----------|
-| **Đăng ký / Đăng nhập (.hcmut.edu)** | **Sprint1** | MVP | [#3 [BE] Auth .hcmut.edu (email/password + JWT)](https://github.com/HCMUT-LostFound/backend/issues/3), [#4 [FE] Màn hình Đăng ký/Đăng nhập + Guard route](https://github.com/HCMUT-LostFound/frontend/issues/4) | backend / frontend |
+| **Đăng nhập (.hcmut.edu)** | **Sprint1** | MVP | [#3 [BE] Auth .hcmut.edu (email/password + JWT)](https://github.com/HCMUT-LostFound/backend/issues/3), [#4 [FE] Màn hình Đăng nhập + Guard route](https://github.com/HCMUT-LostFound/frontend/issues/4) | backend / frontend |
 | **Đăng tin Mất/Nhặt** | **Sprint2** | MVP | [#1 [BE] API tạo bài đăng + lưu ảnh](https://github.com/HCMUT-LostFound/backend/issues/1), [#1 [FE] Form tạo bài đăng (ảnh + mô tả + vị trí)](https://github.com/HCMUT-LostFound/frontend/issues/1) | backend / frontend |
 | **Tìm kiếm / Bộ lọc** | **Sprint3** | MVP | [#2 [BE] API tìm kiếm & lọc](https://github.com/HCMUT-LostFound/backend/issues/2), [#3 [FE] UI tìm kiếm + bộ lọc](https://github.com/HCMUT-LostFound/frontend/issues/3) | backend / frontend |
 | **Trang chi tiết bài đăng** | **Sprint3** | MVP | [#2 [FE] Trang chi tiết bài đăng](https://github.com/HCMUT-LostFound/frontend/issues/2) | frontend | 
