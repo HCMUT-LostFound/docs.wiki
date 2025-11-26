@@ -21,7 +21,7 @@ Từ nghiên cứu trên, nhóm nhận thấy:
 - **Chưa có nền tảng chính thức** nào của trường hỗ trợ quy trình đăng – xác minh – trao đồ – hoàn tất một cách thống nhất.  
 
 ### **Cơ hội cho nhóm**
-- Phát triển **ứng dụng Lost & Found dành riêng cho sinh viên HCMUT** với tài khoản xác thực bằng mã số sinh viên.  
+- Phát triển **ứng dụng Lost & Found dành riêng cho sinh viên HCMUT** với tài khoản xác thực.  
 - Cung cấp **quy trình đăng – tìm – nhận đồ rõ ràng**, có trạng thái từng bước (Lost → Found → Returned).  
 - Tích hợp **chat nội bộ** giúp người nhặt và người mất liên hệ an toàn mà không cần chia sẻ thông tin cá nhân.  
 - Kết nối với **phòng công tác sinh viên hoặc phòng bảo vệ** để xác minh và lưu giữ vật dụng thật.  
