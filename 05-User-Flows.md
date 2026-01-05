@@ -10,7 +10,7 @@
 - **Xác nhận đăng** → hệ thống lưu bài và thông báo **“Đăng thành công”**  
 - **Quay lại trang chính**
 
-<img width="2340" height="740" alt="User Flow - Đăng tin Mất_Nhặt" src="https://github.com/user-attachments/assets/84e7843e-b27f-44a7-b475-83c812d225f7" />
+<img width="2340" height="768" alt="User Flow - Đăng tin Mất_Nhặt" src="https://github.com/user-attachments/assets/d46089c3-fc9a-4bc8-9d0c-b245043a1da1" />
 
 [Xem sơ đồ trên Figma](https://www.figma.com/board/QYa8AvEKG0p2GLivzVeCih/User-Flow---%C4%90%C4%83ng-tin-M%E1%BA%A5t-Nh%E1%BA%B7t?node-id=0-1&p=f&t=WjDPz1Qhbc4RVZmP-0)
 
